@@ -1,0 +1,16 @@
+# BIRD Aerial Yoga Studio
+
+> Aerial yoga studio in Bodakdev, Ahmedabad, Gujarat, India. Classes are taught by certified yoga instructors, and beginners are welcome.
+
+## Classes
+- [Aerial yoga](https://bird-aerial-yoga.github.io/#aerial-yoga): three classes a week, Mon/Wed/Fri or Tue/Thu/Sat
+- [Bungee workout](https://bird-aerial-yoga.github.io/#bungee-workout): full-body, low-impact cardio, held as a special class
+- [Mat yoga](https://bird-aerial-yoga.github.io/#mat-yoga): held as a special class
+
+## Contact
+- Phone and WhatsApp: +91 99988 50145
+- Email: birdaerialyoga@gmail.com
+- Address: 425-B, Platinum Plaza, opp. IOC Petrol Pump, Bodakdev, Ahmedabad, Gujarat 380054
+- Hours: Mon, Wed, Fri 7:00 am to 9:00 pm; Tue, Thu, Sat 7:30 am to 7:30 pm; Sunday closed
+- [Google Maps](https://www.google.com/maps?cid=10049713648938758787)
+- [Instagram](https://www.instagram.com/birdaerialyoga/)
