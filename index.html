@@ -144,6 +144,12 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;width:100%;height:au
       "itemOffered": {
        "@id": "https://bird-aerial-yoga.github.io/#mat-yoga"
       }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@id": "https://bird-aerial-yoga.github.io/#kids-batch"
+      }
      }
     ]
    }
@@ -162,7 +168,99 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;width:100%;height:au
     "@type": "City",
     "name": "Ahmedabad"
    },
-   "url": "https://bird-aerial-yoga.github.io/#aerial-yoga"
+   "url": "https://bird-aerial-yoga.github.io/#aerial-yoga",
+   "hoursAvailable": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+     ],
+     "opens": "07:00",
+     "closes": "08:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+     ],
+     "opens": "08:30",
+     "closes": "09:30"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+     ],
+     "opens": "09:30",
+     "closes": "10:30"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+     ],
+     "opens": "11:00",
+     "closes": "12:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+     ],
+     "opens": "16:30",
+     "closes": "17:30"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+     ],
+     "opens": "18:30",
+     "closes": "19:30"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+     ],
+     "opens": "20:00",
+     "closes": "21:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Tuesday",
+      "Thursday",
+      "Saturday"
+     ],
+     "opens": "07:30",
+     "closes": "08:30"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Tuesday",
+      "Thursday",
+      "Saturday"
+     ],
+     "opens": "18:30",
+     "closes": "19:30"
+    }
+   ]
   },
   {
    "@type": "Service",
@@ -195,6 +293,35 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;width:100%;height:au
     "name": "Ahmedabad"
    },
    "url": "https://bird-aerial-yoga.github.io/#mat-yoga"
+  },
+  {
+   "@type": "Service",
+   "@id": "https://bird-aerial-yoga.github.io/#kids-batch",
+   "name": "Kids batch",
+   "serviceType": "Kids yoga class",
+   "audience": {
+    "@type": "PeopleAudience",
+    "audienceType": "Children"
+   },
+   "provider": {
+    "@id": "https://bird-aerial-yoga.github.io/#studio"
+   },
+   "areaServed": {
+    "@type": "City",
+    "name": "Ahmedabad"
+   },
+   "url": "https://bird-aerial-yoga.github.io/#timings",
+   "hoursAvailable": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Tuesday",
+      "Saturday"
+     ],
+     "opens": "17:30",
+     "closes": "18:30"
+    }
+   ]
   },
   {
    "@type": "WebSite",
@@ -263,10 +390,18 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;width:100%;height:au
     },
     {
      "@type": "Question",
-     "name": "Which days are the classes?",
+     "name": "What are the class timings?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Aerial yoga runs three times a week, on Monday, Wednesday and Friday or on Tuesday, Thursday and Saturday. Bungee workout and mat yoga are special classes on announced dates."
+      "text": "Aerial yoga runs three times a week. Monday, Wednesday and Friday batches start at 7:00, 8:30, 9:30 and 11:00 am, and 4:30, 6:30 and 8:00 pm. Tuesday, Thursday and Saturday batches start at 7:30 am and 6:30 pm. Each class is one hour. Bungee workout and mat yoga are special classes on announced dates."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a batch for kids?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The kids batch runs on Tuesday and Saturday, 5:30 to 6:30 pm."
      }
     },
     {
@@ -303,7 +438,7 @@ header .btn{min-height:44px;padding:6px 20px;background:var(--mag);color:#fff}
 </style>
 <header><div class="in">
 <a class="logo" href="#top" aria-label="BIRD Aerial Yoga Studio, home">BIRD<span>AERIAL YOGA STUDIO</span></a>
-<nav aria-label="Main"><a href="#classes">Classes</a><a href="#reviews">Reviews</a><a href="#first">First class</a><a href="#visit">Visit</a></nav>
+<nav aria-label="Main"><a href="#classes">Classes</a><a href="#timings">Timings</a><a href="#reviews">Reviews</a><a href="#first">First class</a><a href="#visit">Visit</a></nav>
 <a class="btn" href="tel:+919998850145">Call us</a>
 </div></header>
 <main id="top">
@@ -330,13 +465,33 @@ header .btn{min-height:44px;padding:6px 20px;background:var(--mag);color:#fff}
 <section class="classes" id="classes"><div class="in">
 <h2>Classes at the studio</h2>
 <article class="lead" id="aerial-yoga"><img src="images/aerial-yoga-class-bodakdev.jpg" width="1049" height="563" loading="lazy" alt="Group aerial yoga class in Bodakdev, Ahmedabad, with students inverted in orange and yellow hammocks">
-<div><h3>Aerial yoga</h3><p>The hammock carries part of your weight while you work on strength, balance and flexibility. You practise supported stretches, holds and inversions close to the floor.</p><p><b>Three classes a week.</b> Choose Monday, Wednesday and Friday, or Tuesday, Thursday and Saturday.</p></div></article>
+<div><h3>Aerial yoga</h3><p>The hammock carries part of your weight while you work on strength, balance and flexibility. You practise supported stretches, holds and inversions close to the floor.</p><p><b>Three classes a week.</b> Choose Monday, Wednesday and Friday, or Tuesday, Thursday and Saturday.</p><a href="#timings">See batch timings</a></div></article>
 <div class="two">
 <article class="bungee" id="bungee-workout"><img src="images/bungee-workout-class-ahmedabad.jpg" width="835" height="725" loading="lazy" style="object-position:50% 35%" alt="Bungee workout class at BIRD Aerial Yoga Studio, Ahmedabad, with students in harnesses on bungee cords">
 <div><h3>Bungee workout</h3><p>You wear a harness clipped to a bungee cord, then jump, plank and push off the floor. It’s full-body cardio with low impact on your joints. Held as a special class with limited places.</p><a href="https://wa.me/919998850145?text=Hi%2C%20when%20is%20the%20next%20bungee%20workout%20class%3F">Ask for the next bungee date</a></div></article>
 <article class="mat" id="mat-yoga"><img src="images/mat-yoga-class-ahmedabad.jpg" width="1049" height="563" loading="lazy" alt="Mat yoga class seated in meditation at BIRD Aerial Yoga Studio, Ahmedabad">
 <div><h3>Mat yoga</h3><p>Yoga on the floor, with breathing and seated practice. Held as a special class, so message us for the next date.</p></div></article>
 </div></div></section>
+
+<style>
+.times{background:var(--sun);color:#2a1700;padding:clamp(52px,7vw,92px) 0}
+.times h2{margin-bottom:30px}
+.cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px clamp(24px,4vw,56px)}
+.cols>div{border-top:3px solid #2a1700;padding-top:16px}
+.times ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px 28px;font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}
+.cols>div:first-child ul{grid-template:repeat(4,auto)/1fr 1fr;grid-auto-flow:column}
+.times .btn{background:var(--mag);color:#fff;margin-top:34px}
+@media(max-width:860px){.cols{grid-template-columns:1fr}.cols>div:first-child ul{column-gap:14px;font-size:18px}}
+</style>
+<section class="times" id="timings"><div class="in">
+<h2>Batch timings</h2>
+<div class="cols">
+<div><h3>Monday, Wednesday, Friday</h3><ul><li>7:00 – 8:00 am</li><li>8:30 – 9:30 am</li><li>9:30 – 10:30 am</li><li>11 am – 12 noon</li><li>4:30 – 5:30 pm</li><li>6:30 – 7:30 pm</li><li>8:00 – 9:00 pm</li></ul></div>
+<div><h3>Tuesday, Thursday, Saturday</h3><ul><li>7:30 – 8:30 am</li><li>6:30 – 7:30 pm</li></ul></div>
+<div><h3>Kids batch, Tuesday and Saturday</h3><ul><li>5:30 – 6:30 pm</li></ul></div>
+</div>
+<a class="btn" href="https://wa.me/919998850145?text=Hi%2C%20I%20want%20to%20join%20an%20aerial%20yoga%20class.%20Which%20batch%20has%20space%3F">Check space on WhatsApp</a>
+</div></section>
 
 <style>
 .reviews{background:var(--mag);color:#fff;padding:clamp(56px,8vw,100px) 0}
@@ -369,7 +524,8 @@ dl{margin:26px 0 0}dt{font-weight:700;font-size:20px;color:var(--mag);margin-top
 <dt>What should I wear?</dt><dd>Fitted leggings or track pants and a top that covers your underarms and waist, so the fabric doesn’t rub. Take off rings, watches and other jewellery.</dd>
 <dt>When should I eat before class?</dt><dd>Come on a light stomach. Leave two to three hours after a full meal, because you will be upside down.</dd>
 <dt>Is it safe for me?</dt><dd>Hanging upside down doesn’t suit everyone. If you are pregnant, had recent surgery, or have high or low blood pressure, glaucoma, vertigo, or a heart, neck or back condition, check with your doctor and tell your instructor before class.</dd>
-<dt>Which days are the classes?</dt><dd>Aerial yoga runs three times a week, on Monday, Wednesday and Friday or on Tuesday, Thursday and Saturday. Bungee workout and mat yoga are special classes on announced dates.</dd>
+<dt>What are the class timings?</dt><dd>Aerial yoga runs three times a week. Monday, Wednesday and Friday batches start at 7:00, 8:30, 9:30 and 11:00 am, and 4:30, 6:30 and 8:00 pm. Tuesday, Thursday and Saturday batches start at 7:30 am and 6:30 pm. Each class is one hour. Bungee workout and mat yoga are special classes on announced dates.</dd>
+<dt>Is there a batch for kids?</dt><dd>Yes. The kids batch runs on Tuesday and Saturday, 5:30 to 6:30 pm.</dd>
 <dt>How do I join?</dt><dd>WhatsApp or call 99988 50145 and ask which batch has space.</dd></dl></div>
 <img src="images/bird-aerial-yoga-studio.jpg" width="1045" height="543" loading="lazy" alt="The mirrored studio floor at Platinum Plaza, Bodakdev">
 </div></section>
@@ -384,7 +540,7 @@ tr.now{background:var(--sun);color:#2a1700}tr.now *{font-weight:700}
 footer{background:var(--deep);color:#fff;padding:28px 0;font-size:16px}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}footer a{display:inline-block;padding:8px 0}
 .bar{display:none}
 @media(max-width:860px){.visit .in{grid-template-columns:1fr}
-.bar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:5}.bar a{padding:15px 8px;text-align:center;font-weight:700;text-decoration:none;background:var(--sun);color:#2a1700}.bar a+a{background:var(--mag);color:#fff}}
+.bar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:5}.bar a{padding:15px 8px;text-align:center;font-weight:700;text-decoration:none;background:var(--deep);color:#fff}.bar a+a{background:var(--mag);color:#fff}}
 </style>
 <section class="visit" id="visit"><div class="in">
 <div><h2>Visit us in Bodakdev</h2>
